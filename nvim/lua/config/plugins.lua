@@ -103,9 +103,9 @@ vim.api.nvim_set_hl(0, "LspReferenceWrite", { underline = true, bold = true, bg 
 
 -- Treesitter (install parsers — highlighting enabled via FileType autocmd below).
 require("nvim-treesitter").install({
-  "bash", "css", "go", "html", "java", "javascript", "json", "kotlin", "lua",
-  "markdown", "markdown_inline", "proto", "python", "ruby", "tsx", "typescript",
-  "vim", "vimdoc", "yaml",
+  "angular", "bash", "css", "go", "html", "java", "javascript", "json", "kotlin",
+  "lua", "markdown", "markdown_inline", "proto", "python", "ruby", "tsx",
+  "typescript", "vim", "vimdoc", "yaml",
 })
 
 vim.api.nvim_create_autocmd("FileType", {

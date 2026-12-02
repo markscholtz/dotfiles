@@ -45,6 +45,12 @@ autocmd({ "BufNewFile", "BufRead" }, {
 
 autocmd({ "BufNewFile", "BufRead" }, {
   group = ft_group,
+  pattern = "*.ng.html",
+  callback = function() vim.bo.filetype = "htmlangular" end,
+})
+
+autocmd({ "BufNewFile", "BufRead" }, {
+  group = ft_group,
   pattern = "Guardfile",
   callback = function() vim.bo.filetype = "ruby" end,
 })
